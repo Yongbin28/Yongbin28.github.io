@@ -65,3 +65,12 @@
 @media(max-width:1100px){.systems-workbench{gap:24px}.systems-atlas{width:min(100%,640px);margin:auto}.system-instrument{grid-template-columns:1fr 1.2fr}.instrument-screen{min-height:240px}.instrument-copy{border:0}}
 @media(max-width:720px){.systems.section{padding-top:56px;padding-bottom:56px}.systems-head h2{font-size:44px}.work-row{padding:20px 0}.work-name h3{font-size:26px}.systems-atlas{min-height:470px;border-radius:0}.atlas-node{width:120px;min-height:72px}.atlas-node b{font-size:12px}.atlas-node small{font-size:9px}.atlas-core{width:110px;height:110px}.atlas-core b{font-size:20px}.node-etap,.node-micro{top:5%}.node-energy,.node-piezo{bottom:10%}.system-instrument{grid-template-columns:1fr;border-radius:18px}.instrument-screen{min-height:160px}.instrument-wafer{width:140px;height:140px}.instrument-copy{padding:20px}.work-detail-heading{margin-top:32px}}
 @media(prefers-reduced-motion:reduce){.work-name h3,.work-open span{transition:none}.work-row:hover .work-name h3,.work-row:focus-within .work-name h3,.work-open:hover span{transform:none}}
+
+/* Programme outcome scores */
+.po-scores{margin:32px 0 48px}
+.po-scores h3{font-size:24px;line-height:1.2;margin:0}
+.po-scores p{margin:8px 0 20px}
+.po-scores dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(96px,1fr));gap:1px;margin:0;border:1px solid var(--line);background:var(--line)}
+.po-scores dl>div{padding:12px;background:var(--white)}
+.po-scores dt{font-weight:700}
+.po-scores dd{margin:0;font-variant-numeric:tabular-nums}
